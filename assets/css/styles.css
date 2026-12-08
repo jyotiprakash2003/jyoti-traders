@@ -48,6 +48,7 @@
 html {
   scroll-behavior: smooth;
   font-size: 16px;
+  overflow-x: hidden;
 }
 
 body {
@@ -58,6 +59,7 @@ body {
   line-height: 1.65;
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
+  width: 100%;
 }
 
 img {
@@ -377,6 +379,14 @@ textarea {
   align-items: center;
 }
 
+.hero-grid > *,
+.grid-2 > *,
+.grid-3 > *,
+.grid-4 > *,
+.contact-layout > * {
+  min-width: 0;
+}
+
 .hero-eyebrow {
   display: inline-flex;
   align-items: center;
@@ -403,7 +413,8 @@ textarea {
 .hero-lead {
   font-size: 1.08rem;
   color: rgba(255, 255, 255, 0.84);
-  max-width: 58ch;
+  max-width: 100%;
+  width: min(58ch, 100%);
   margin-bottom: 1.85rem;
 }
 
@@ -1183,7 +1194,27 @@ tr:last-child td {
   }
 
   .hero {
-    padding: 3.25rem 0 3rem;
+    padding: 2.75rem 0 2.75rem;
+  }
+
+  .hero-eyebrow {
+    font-size: 0.7rem;
+    letter-spacing: 0.05em;
+    max-width: 100%;
+    white-space: normal;
+  }
+
+  .hero h1 {
+    font-size: 1.72rem;
+  }
+
+  .hero-card {
+    padding: 1.25rem;
+  }
+
+  .dispatch-item {
+    flex-direction: column;
+    align-items: flex-start;
   }
 
   .hero-cta .btn {
